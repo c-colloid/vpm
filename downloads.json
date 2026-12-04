@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "timezone": "Asia/Tokyo",
- "updatedAt": "2026-12-04T08:02:11Z",
+ "updatedAt": "2026-12-04T20:59:09Z",
  "packages": {
   "jp.colloid.lipsyncsetter": {
    "total": 17,
@@ -12,10 +12,10 @@
    }
   },
   "jp.colloid.nemfdeform": {
-   "total": 862,
+   "total": 868,
    "versions": {
-    "0.1.1": 474,
-    "0.1.0": 388
+    "0.1.1": 477,
+    "0.1.0": 391
    }
   },
   "jp.colloid.pbreplacer": {
@@ -442,6 +442,22 @@
     },
     "jp.colloid.unity-agent-panel": {
      "0.61.1": 8
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "totals": {
+    "jp.colloid.lipsyncsetter": 17,
+    "jp.colloid.nemfdeform": 868,
+    "jp.colloid.pbreplacer": 15850,
+    "jp.colloid.uitk-font-fix": 139,
+    "jp.colloid.unity-agent-panel": 222
+   },
+   "versions": {
+    "jp.colloid.nemfdeform": {
+     "0.1.1": 477,
+     "0.1.0": 391
     }
    }
   }
