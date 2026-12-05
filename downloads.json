@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "timezone": "Asia/Tokyo",
- "updatedAt": "2026-12-04T20:59:09Z",
+ "updatedAt": "2026-12-05T08:00:14Z",
  "packages": {
   "jp.colloid.lipsyncsetter": {
    "total": 17,
@@ -12,16 +12,16 @@
    }
   },
   "jp.colloid.nemfdeform": {
-   "total": 868,
+   "total": 872,
    "versions": {
-    "0.1.1": 477,
-    "0.1.0": 391
+    "0.1.1": 479,
+    "0.1.0": 393
    }
   },
   "jp.colloid.pbreplacer": {
-   "total": 15850,
+   "total": 15851,
    "versions": {
-    "3.0.0": 99,
+    "3.0.0": 100,
     "3.0.0-beta.10": 9,
     "3.0.0-beta.9": 3,
     "3.0.0-beta.8": 2,
@@ -63,9 +63,9 @@
    }
   },
   "jp.colloid.uitk-font-fix": {
-   "total": 139,
+   "total": 140,
    "versions": {
-    "0.4.1": 104,
+    "0.4.1": 105,
     "0.4.0": 22,
     "0.3.0": 5,
     "0.2.0": 4,
@@ -449,15 +449,21 @@
    "date": "2026-12-05",
    "totals": {
     "jp.colloid.lipsyncsetter": 17,
-    "jp.colloid.nemfdeform": 868,
-    "jp.colloid.pbreplacer": 15850,
-    "jp.colloid.uitk-font-fix": 139,
+    "jp.colloid.nemfdeform": 872,
+    "jp.colloid.pbreplacer": 15851,
+    "jp.colloid.uitk-font-fix": 140,
     "jp.colloid.unity-agent-panel": 222
    },
    "versions": {
     "jp.colloid.nemfdeform": {
-     "0.1.1": 477,
-     "0.1.0": 391
+     "0.1.1": 479,
+     "0.1.0": 393
+    },
+    "jp.colloid.pbreplacer": {
+     "3.0.0": 100
+    },
+    "jp.colloid.uitk-font-fix": {
+     "0.4.1": 105
     }
    }
   }
