@@ -1,27 +1,27 @@
 {
  "schema": 1,
  "timezone": "Asia/Tokyo",
- "updatedAt": "2026-12-13T21:55:25Z",
+ "updatedAt": "2026-12-14T14:28:52Z",
  "packages": {
   "jp.colloid.lipsyncsetter": {
-   "total": 17,
+   "total": 18,
    "versions": {
     "1.4.1": 7,
     "1.4.2-beta.1": 1,
-    "1.4.2-beta.2": 9
+    "1.4.2-beta.2": 10
    }
   },
   "jp.colloid.nemfdeform": {
-   "total": 951,
+   "total": 959,
    "versions": {
-    "0.1.1": 521,
-    "0.1.0": 430
+    "0.1.1": 525,
+    "0.1.0": 434
    }
   },
   "jp.colloid.pbreplacer": {
-   "total": 15971,
+   "total": 15972,
    "versions": {
-    "3.0.0": 106,
+    "3.0.0": 107,
     "3.0.0-beta.10": 12,
     "3.0.0-beta.9": 6,
     "3.0.0-beta.8": 5,
@@ -63,9 +63,9 @@
    }
   },
   "jp.colloid.uitk-font-fix": {
-   "total": 158,
+   "total": 159,
    "versions": {
-    "0.4.1": 111,
+    "0.4.1": 112,
     "0.4.0": 25,
     "0.3.0": 8,
     "0.2.0": 7,
@@ -73,13 +73,13 @@
    }
   },
   "jp.colloid.unity-agent-panel": {
-   "total": 224,
+   "total": 226,
    "versions": {
     "0.62.0-beta.4": 4,
     "0.62.0-beta.3": 6,
     "0.62.0-beta.2": 2,
     "0.62.0-beta.1": 2,
-    "0.61.1": 9,
+    "0.61.1": 10,
     "0.61.1-beta.1": 3,
     "0.61.0": 5,
     "0.61.0-beta.9": 2,
@@ -139,7 +139,7 @@
     "0.62.0-beta.5": 3,
     "0.62.0-beta.6": 4,
     "0.62.0-beta.7": 5,
-    "0.62.0-beta.8": 2
+    "0.62.0-beta.8": 3
    }
   }
  },
@@ -700,22 +700,29 @@
   {
    "date": "2026-12-14",
    "totals": {
-    "jp.colloid.lipsyncsetter": 17,
-    "jp.colloid.nemfdeform": 951,
-    "jp.colloid.pbreplacer": 15971,
-    "jp.colloid.uitk-font-fix": 158,
-    "jp.colloid.unity-agent-panel": 224
+    "jp.colloid.lipsyncsetter": 18,
+    "jp.colloid.nemfdeform": 959,
+    "jp.colloid.pbreplacer": 15972,
+    "jp.colloid.uitk-font-fix": 159,
+    "jp.colloid.unity-agent-panel": 226
    },
    "versions": {
     "jp.colloid.nemfdeform": {
-     "0.1.1": 521,
-     "0.1.0": 430
+     "0.1.1": 525,
+     "0.1.0": 434
     },
     "jp.colloid.pbreplacer": {
-     "3.0.0": 106
+     "3.0.0": 107
     },
     "jp.colloid.uitk-font-fix": {
-     "0.4.1": 111
+     "0.4.1": 112
+    },
+    "jp.colloid.lipsyncsetter": {
+     "1.4.2-beta.2": 10
+    },
+    "jp.colloid.unity-agent-panel": {
+     "0.61.1": 10,
+     "0.62.0-beta.8": 3
     }
    }
   }
